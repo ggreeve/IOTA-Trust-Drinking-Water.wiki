@@ -1,9 +1,4 @@
 # Welcome to the IOTA-Trust-Drinking-Water wiki!
-## THIS PAGE IS UNDER CONSTRUCTION,
-These are just my personal notes
-
-
-
 
 Log into your Rpi’s console:
 
