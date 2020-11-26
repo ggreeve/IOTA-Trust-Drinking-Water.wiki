@@ -9,7 +9,7 @@ Log into your Rpi’s console:
 
 1. Install node-red for Raspberry Pi use [node-red install](https://nodered.org/docs/getting-started/raspberrypi)
 
-2. After installation visit this webpage to access node-red's interface here [localhost:1880](localhost:1880) or )pOfTheNodeRedMachine:1880
+2. After installation visit this webpage to access node-red's interface here [http://localhost:1880](http://localhost:1880) or )pOfTheNodeRedMachine:1880
 
 3. Install the following nodes from Menu – Manage pallets - Install. Then search for these and install them one at a time
  * node-red-dashboard
