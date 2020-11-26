@@ -48,6 +48,8 @@ create a .env file in examples folder and add your seed like this seed=yourseedh
 to run node 06_websockets.js 
 it will start and generate a the first address for the seed. You can then load this address with some tokens. Any “payouts” you make will be come from this address.
 
-
+8. Optional, Create your own DiD and VC
+* How to build generate and attach your own DiD [https://github.com/huhn511/trust-fabric](https://github.com/huhn511/trust-fabric)
+* How to build generate and attach your own DiD [hhttps://github.com/huhn511/iota-identity-js-workshop](https://github.com/huhn511/iota-identity-js-workshop)
 
 
