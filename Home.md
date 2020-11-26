@@ -50,6 +50,6 @@ it will start and generate a the first address for the seed. You can then load t
 
 8. Optional, Create your own DiD and VC
 * How to build generate and attach your own DiD [https://github.com/huhn511/trust-fabric](https://github.com/huhn511/trust-fabric)
-* How to build generate and attach your own DiD [hhttps://github.com/huhn511/iota-identity-js-workshop](https://github.com/huhn511/iota-identity-js-workshop)
+* How generate a VC [hhttps://github.com/huhn511/iota-identity-js-workshop](https://github.com/huhn511/iota-identity-js-workshop)
 
 
